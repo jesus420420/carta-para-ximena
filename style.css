@@ -1,0 +1,87 @@
+* {
+  box-sizing: border-box;
+  font-family: "Georgia", serif;
+}
+
+body {
+  margin: 0;
+  min-height: 100vh;
+  background: linear-gradient(135deg, #2b0a3d, #5b2b82, #c9a23f);
+  color: white;
+  overflow-y: auto; /* ← ESTO ARREGLA QUE EL TEXTO BAJE */
+}
+
+#inicio {
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+#inicio button {
+  padding: 15px 30px;
+  font-size: 18px;
+  border-radius: 30px;
+  border: none;
+  cursor: pointer;
+}
+
+.oculto {
+  display: none;
+}
+
+#contenido {
+  padding: 80px 20px;
+  text-align: center;
+}
+
+/* CORAZÓN */
+#corazon {
+  font-size: 120px;
+  margin-bottom: 40px;
+  animation: latido 2.5s infinite ease-in-out;
+}
+
+@keyframes latido {
+  0% { transform: scale(1); }
+  50% { transform: scale(1.15); }
+  100% { transform: scale(1); }
+}
+
+/* CONTADOR */
+#contador {
+  margin-bottom: 60px;
+  opacity: 0;
+  transition: all 6s ease;
+}
+
+#contador.mostrar {
+  opacity: 1;
+}
+
+#contador.chico {
+  transform: scale(0.7);
+  opacity: 0.85;
+}
+
+/* CARTA */
+#carta {
+  max-width: 600px;
+  margin: 0 auto;
+  background: rgba(255,255,255,0.95);
+  color: #333;
+  padding: 40px;
+  border-radius: 15px;
+  opacity: 0;
+  transform: translateY(40px);
+  transition: all 12s ease;
+}
+
+#carta.mostrar {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+#carta h2 {
+  text-align: center;
+}
